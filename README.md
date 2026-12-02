@@ -1,0 +1,2 @@
+# MINDTRACK-AI-HYBRID-WEARABLE-NON-WEARABLE-IOT-MENTAL-HEALTH-MONITORING-AND-CARE-SYSTEM
+MindTrack AI is a hybrid IoT-based mental health monitoring system that integrates wearable and non-wearable sensors with AI to monitor stress, anxiety, and burnout. It uses machine learning for real-time risk detection, personalized recommendations, and early intervention while ensuring data privacy through secure edge processing.
